@@ -1,0 +1,22 @@
+name: Proponer una mejora
+description: Una función nueva o un cambio en una existente
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué problema resuelve
+      description: Quién lo tiene y cuándo aparece.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Qué propones
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Cómo sabremos que está listo
+      description: Si la propuesta se acepta, esto será la base de la spec.

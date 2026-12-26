@@ -1,0 +1,36 @@
+name: Reportar un error
+description: Algo no funciona como debería
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Este repositorio es público. No incluyas nombres, correos ni datos reales de técnicos o supervisores.
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué pasó
+      description: Qué viste y qué esperabas ver.
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
+      placeholder: |
+        1. Entrar como supervisor
+        2. Abrir la bitácora
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: rol
+    attributes:
+      label: Rol
+      options: [Root, Coordinador, Supervisor, Técnico (sin cuenta)]
+    validations:
+      required: true
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Dispositivo y navegador
+      placeholder: Android 14, Chrome
